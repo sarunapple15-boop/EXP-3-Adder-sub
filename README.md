@@ -143,6 +143,14 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ### Output
 <img width="1917" height="1026" alt="MONITOR 1" src="https://github.com/user-attachments/assets/ab2f145d-3569-4ea9-8ee5-46feeead052b" />
 <img width="1912" height="1021" alt="MONITOR2" src="https://github.com/user-attachments/assets/2660b7cd-b41e-4a63-b1cb-deca4bcdd599" />
+
+HALF ADDER:
+<img width="1600" height="1200" alt="HALF ADDER" src="https://github.com/user-attachments/assets/18103591-42aa-4726-ac10-3c2e57a41667" />
+
+HALF SUBRACTOR:
+<img width="1600" height="1200" alt="HALF ADDER" src="https://github.com/user-attachments/assets/48b5edd2-39bb-4c4a-a4c2-89231bc6fefd" />
+
+
 ### Viva-Voce Questions
 
 •	What is a Half Adder, and what are its limitations compared to a Full Adder?
